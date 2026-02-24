@@ -1,0 +1,23 @@
+# Expo / React Native default ignore
+
+node_modules/
+.expo/
+.expo-shared/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Metro / cache
+.expo/
+.expo-shared/
+.expo/web-build/
+.expo/bundles/
+.expo/android/
+.expo/ios/
+.expo/packager-info.json
+.expo/settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
