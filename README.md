@@ -4,8 +4,9 @@ This is a starter Expo-managed React Native app that resembles the provided UI m
 
 ## Run
 
-1. `npm install`
-2. `npm start`
+1. npm install
+2. npx expo start -c
+3. Scan QR with Expo Go or run in emulator.
 
 ## TypeScript
 
